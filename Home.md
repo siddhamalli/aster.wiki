@@ -1,1 +1,17 @@
-test page
+" <table> <tr><th colspan="4">Total customers: " + String.format("%,d", totalCust) +"</th></tr> "
++ "<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>"
++ "<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>"
++ "<tr><td>" 
++ "Self Serve only customers: " + String.format("%,d",totalSSCust) + " (" + (totalSSCust*100/totalCust) +"%)</td><td>" + "Customers with no prior touchpoints: " + String.format("%,d",totalNoTPCust) +" (" + (totalNoTPCust*100/totalCust) +"%)</td>"
++ "<td colspan="2">"
++ "Customers with at least one human touchpoint: " + String.format("%,d",totalHmTPCust) + " (" + (totalHmTPCust*100/totalCust) +"%)</td></tr> "
++ "<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>"
++ "<tr><td>" + " Self Serve only touchpoints: " + String.format("%,d",totalSSOnlyTP) + " (Avg: " + String.format("%.2f", ((double)totalSSOnlyTP/(double)totalSSCust)) + ")</td><td>&nbsp;</td><td>" + " Human touchpoints: " + String.format("%,d",totalHMTP) + " (Avg: " + String.format("%.2f", ((double)totalHMTP/(double)totalHmTPCust)) + ")</td><td>" + " Self serve touchpoints for customers who also had human touchpoints: " + String.format("%,d",totalSSTP) + " (Avg: " + String.format("%.2f", ((double)totalSSTP/(double)totalHmTPCust)) + ")</td></tr> "
++ "<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>"
++ "<tr><td>" + " - desktop web touchpoints: " + String.format("%,d",dwTP) + " (" + (dwTP*100/totalSSOnlyTP) +"%)</td><td>&nbsp;</td><td>" + " - ACSS touchpoints: " + String.format("%,d",acssTP) + " (" + ( acssTP*100/totalHMTP) +"%)</td><td>" + " - desktop web touchpoints: " + String.format("%,d",dwTP1) + " (" + ( dwTP1*100/totalSSTP) +"%)</td></tr> "
++ "<tr><td>" + " - mobile web touchpoints: " + String.format("%,d",mwTP) + " (" + (mwTP*100/totalSSOnlyTP) +"%)</td><td>&nbsp;</td><td>" + " - Store touchpoints: " + String.format("%,d",storeTP) + " (" + ( storeTP*100/totalHMTP) +"%)</td><td>" + " - mobile web touchpoints: " + String.format("%,d",mwTP1) + " (" + ( mwTP1*100/totalSSTP) +"%)</td></tr> "
++ "<tr><td>" + " - mobile app touchpoints: " + String.format("%,d",maTP) + " (" + (maTP*100/totalSSOnlyTP) +"%)</td><td>&nbsp;</td><td>" + " - Chat touchpoints: " + String.format("%,d",chatTP) + " (" + ( chatTP*100/totalHMTP) +"%)</td><td>" + " - mobile app touchpoints: " + String.format("%,d",maTP1) + " (" + ( maTP1*100/totalSSTP) +"%)</td></tr> "
++ "<tr><td>" + " - ivr touchpoints: " + String.format("%,d",ivrTP) + " (" + (ivrTP*100/totalSSOnlyTP) +"%)</td><td>&nbsp;</td><td>&nbsp;</td><td>" + " - ivr touchpoints: " + String.format("%,d",ivrTP1) + " (" + ( ivrTP1*100/totalSSTP) +"%)";</td></tr>
++ "<tr><td>&nbsp;</td></tr>
++ "<tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td></td></tr>"
++ "</table>"
